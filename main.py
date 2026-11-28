@@ -64,7 +64,7 @@ class VentanaMonitorGNSS(QMainWindow, Ui_MainWindow):
             umbral_error=self.spin_umbral_error.value(),
             umbral_satelites=self.spin_umbral_satelites.value(),
             ventana_movil=self.spin_ventana_movil.value(),
-    )
+        )
 
     def seleccionar_archivo(self) -> None:
         """Abre el diálogo explorador para seleccionar un archivo CSV (RF-01)."""
@@ -191,7 +191,7 @@ class VentanaMonitorGNSS(QMainWindow, Ui_MainWindow):
                     celda.setBackground(QBrush(colores_estado[texto]))
                 self.tabla_resumen.setItem(fila, col, celda)
 
-    
+
     def actualizar_vista_receptor(self) -> None:
         """Actualiza los 3 gráficos temporales para el receptor seleccionado (RF-06)."""
         if self.procesador.df_limpio is None or self.combo_receptor.count() == 0:

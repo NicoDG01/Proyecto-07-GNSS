@@ -89,7 +89,7 @@ class ProcesadorGNSS:
             self.resumen_receptores.append(resumen_rec)
             for prob in problemas_rec:
                 self.diagnosticos.append(f"{rec}: {prob}")
-                
+
     def calcular_calidad_global(self, params: ParametrosAnalisis) -> dict:
         """Calcula indicadores globales de la red: disponibilidad y mediciones desfavorables."""
         if self.df_limpio is None or self.df_limpio.empty:
@@ -118,7 +118,7 @@ class ProcesadorGNSS:
             "alerta": estados.count("Alerta"),
             "critico": estados.count("Crítico"),
         }
-    
+
     def _evaluar_receptor(
         self, rec: str, sub: pd.DataFrame, params: ParametrosAnalisis
     ) -> tuple[dict, list[str]]:
@@ -231,7 +231,7 @@ class ProcesadorGNSS:
         if problemas:
             return "Alerta"
         return "Normal"
- 
+
     def obtener_datos_receptor(self, receptor: str, ventana_movil: int) -> pd.DataFrame:
         """Devuelve la serie temporal de un receptor con promedio móvil (RF-04, RF-06)."""
         if self.df_limpio is None:
