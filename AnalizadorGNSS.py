@@ -27,7 +27,7 @@ class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         if not MainWindow.objectName():
             MainWindow.setObjectName(u"MainWindow")
-        MainWindow.resize(1148, 792)
+        MainWindow.resize(1115, 909)
         self.action_abrir_csv = QAction(MainWindow)
         self.action_abrir_csv.setObjectName(u"action_abrir_csv")
         self.action_cerrar = QAction(MainWindow)
@@ -237,7 +237,7 @@ class Ui_MainWindow(object):
         MainWindow.setCentralWidget(self.centralwidget)
         self.menubar = QMenuBar(MainWindow)
         self.menubar.setObjectName(u"menubar")
-        self.menubar.setGeometry(QRect(0, 0, 1148, 22))
+        self.menubar.setGeometry(QRect(0, 0, 1115, 22))
         self.menuArchivo = QMenu(self.menubar)
         self.menuArchivo.setObjectName(u"menuArchivo")
         self.menuAyuda = QMenu(self.menubar)
